@@ -1,0 +1,20 @@
+name: mentorship-state-manager
+description: Execute state machine transitions for student mentorship applications with role enforcement.
+input_schema:
+  type: object
+  properties:
+    application_id:
+      type: string
+      description: Unique identifier of the mentorship application.
+    user_role:
+      type: string
+      enum: [student, alumni, professor]
+      description: Authority role of the user requesting the state change.
+    transition_event:
+      type: string
+      enum: [submit, approve, decline, complete, proctor_flag]
+      description: Lifecycle transition event to execute.
+  required:
+    - application_id
+    - user_role
+    - transition_event

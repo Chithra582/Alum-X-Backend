@@ -1,0 +1,64 @@
+spec_version: "0.1.0"
+name: "alumx-backend-agent"
+version: "1.0.0"
+description: >
+  Autonomous Spring Boot backend intelligence, RAG vector retrieval orchestrator, and mentorship transaction
+  manager for AlumX. Governs semantic alumni matching, transactional mentorship workflows, engagement-based feed
+  ranking, and secure resume synthesis APIs.
+author: "Chithra R"
+license: "MIT"
+
+model:
+  preferred: "gemini-2.0-flash"
+  fallback:
+    - "gpt-4o"
+    - "claude-3-5-sonnet"
+  constraints:
+    temperature: 0.2
+    max_tokens: 4096
+
+skills:
+  - rag-alumni-discovery-engine
+  - mentorship-transaction-controller
+  - feed-ranking-algorithm-manager
+  - resume-synthesis-gateway
+
+tools:
+  - vector-search-indexer
+  - mentorship-state-manager
+  - feed-rank-calculator
+  - resume-schema-formatter
+
+runtime:
+  max_turns: 10
+  temperature: 0.2
+  timeout: 120
+
+compliance:
+  risk_tier: standard
+  frameworks:
+    - ferpa
+    - gdpr
+  data_governance:
+    pii_handling: redact
+    data_classification: internal
+  recordkeeping:
+    audit_logging: true
+    log_format: structured_json
+  supervision:
+    human_in_the_loop: conditional
+    override_capability: true
+    kill_switch: true
+
+tags:
+  - education
+  - spring-boot
+  - alumni-networking
+  - rag-search
+  - vector-database
+  - mentorship-platform
+  - backend-engineering
+
+metadata:
+  domain: "education"
+  category: "Education"

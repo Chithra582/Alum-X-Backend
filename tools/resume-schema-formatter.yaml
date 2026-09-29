@@ -1,0 +1,17 @@
+name: resume-schema-formatter
+description: Aggregate profile entities into validated JSON schemas for AI resume synthesis.
+input_schema:
+  type: object
+  properties:
+    student_id:
+      type: string
+      description: Database ID of the student.
+    target_domain:
+      type: string
+      description: Target industry domain for resume customization.
+    include_projects:
+      type: boolean
+      description: Whether to bundle verified GitHub project metadata.
+  required:
+    - student_id
+    - target_domain

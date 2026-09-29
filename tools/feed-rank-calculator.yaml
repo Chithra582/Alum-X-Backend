@@ -1,0 +1,22 @@
+name: feed-rank-calculator
+description: Compute feed ranking scores for alumni blog posts based on engagement and decay formulas.
+input_schema:
+  type: object
+  properties:
+    post_id:
+      type: string
+      description: Unique identifier of the blog post.
+    upvote_count:
+      type: integer
+      description: Current total upvote count.
+    comment_count:
+      type: integer
+      description: Current total comment count.
+    age_hours:
+      type: number
+      description: Age of the post in hours.
+  required:
+    - post_id
+    - upvote_count
+    - comment_count
+    - age_hours

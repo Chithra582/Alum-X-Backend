@@ -1,0 +1,21 @@
+name: vector-search-indexer
+description: Query or index alumni skill embeddings in Vector DB for semantic matching.
+input_schema:
+  type: object
+  properties:
+    action:
+      type: string
+      enum: [query, index, delete]
+      description: Vector database operation to perform.
+    query_text:
+      type: string
+      description: The student skill and interest query string to match.
+    filter_company:
+      type: string
+      description: Optional company filter for targeted alumni search.
+    top_k:
+      type: integer
+      description: Number of top candidate matches to retrieve.
+  required:
+    - action
+    - query_text

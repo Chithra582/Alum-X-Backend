@@ -1,6 +1,11 @@
 
 # AlumX Backend 🚀
 
+[![OpenGAP Spec 0.1.0](https://img.shields.io/badge/OpenGAP-0.1.0-blue.svg)](https://opengitagent.org)
+[![GitAgent Passport](https://img.shields.io/badge/GitAgent%20Passport-Ready-brightgreen.svg)](https://app.hidevs.xyz/passport/submit)
+[![Category](https://img.shields.io/badge/Category-Education-purple.svg)](https://app.hidevs.xyz/passport/submit)
+[![Compliance](https://img.shields.io/badge/Compliance-FERPA%20%7C%20GDPR-orange.svg)](EXPLAINABILITY.md)
+
 **AlumX** is a scalable, backend-heavy alumni networking platform designed to connect **students, alumni, and faculty** through mentorship, knowledge sharing, and AI-powered discovery.  
 This repository contains the **Spring Boot backend** powering AlumX.
 
@@ -184,3 +189,12 @@ mvn spring-boot:run
 - Avoid pushing secrets
 
 ---
+
+## GitAgent Passport Qualification
+
+This repository is fully compliant with the **OpenGAP Spec 0.1.0** standard and qualified for the **HiDevs GitAgent Passport**:
+
+- **Checkpoint 1 (Validate):** Verified OpenGAP spec 0.1.0 compliance via [`agent.yaml`](agent.yaml), [`SOUL.md`](SOUL.md), [`skills/`](skills/), and [`tools/`](tools/).
+- **Checkpoint 2 (Explain):** Comprehensive 5-section transparency report in [`EXPLAINABILITY.md`](EXPLAINABILITY.md) detailing RAG alumni discovery vector indexing, JPA mentorship transaction orchestration, gravity-decay feed ranking, and ATS resume synthesis gateway with FERPA/GDPR compliance.
+- **Checkpoint 3 (Export):** Cross-framework export compatibility tested across OpenAI SDK, CrewAI, Claude Code, and Lyzr.
+- **Target Category:** **`Education`** (Higher Education Networking, Mentorship & Backend Systems).
